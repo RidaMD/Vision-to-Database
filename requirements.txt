@@ -1,0 +1,8 @@
+pandas
+sqlalchemy
+pymongo
+neo4j
+python-dotenv
+streamlit
+openpyxl
+six
